@@ -49,6 +49,20 @@ document.addEventListener("DOMContentLoaded", () => {
       href: "digital-marketing.html",
     },
     {
+      title: "AI Video Creation",
+      description:
+        "Create engaging AI-powered videos for marketing, social media, product promotions and brand communication with faster production and consistent quality.",
+      icon: "fa-solid fa-video",
+      href: "ai-video-creation.html",
+    },
+    {
+      title: "AI Automation",
+      description:
+        "Automate repetitive business processes with intelligent AI workflows that improve efficiency, reduce manual effort and support faster operations.",
+      icon: "fa-solid fa-robot",
+      href: "ai-automation.html",
+    },
+    {
       title: "IT Staffing",
       description:
         "Build high-performing technology teams with qualified contract, direct-hire and staff augmentation professionals.",

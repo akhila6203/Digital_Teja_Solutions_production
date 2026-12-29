@@ -75,6 +75,17 @@ const serviceLinks = [
     name: "Digital Marketing",
     href: "digital-marketing.html",
   },
+  // NEW SERVICE
+  {
+    name: "AI Video Creation",
+    href: "ai-video-creation.html",
+  },
+
+  // NEW SERVICE
+  {
+    name: "AI Automation",
+    href: "ai-automation.html",
+  },
 ];
 
 /* =========================================================

@@ -262,6 +262,11 @@ function renderServicePage(
       return renderDigitalMarketing(
         service
       );
+    case "ai-video-creation":
+case "ai-automation":
+  return renderAIService(
+    service
+  );
 
     default:
       return renderCommonService(
@@ -2594,6 +2599,222 @@ function renderCommonService(service) {
   `;
 }
 
+/* =========================================================
+   AI SERVICES
+   Used by:
+   - AI Video Creation
+   - AI Automation
+========================================================= */
+
+function renderAIService(service) {
+  const cards = safeArray(service.cards);
+
+  return `
+
+    <!-- ===============================================
+         AI SERVICE INTRO
+    ================================================ -->
+
+    <section class="service-section ai-service-intro">
+
+      <div class="container ai-service-intro-grid">
+
+        <!-- LEFT IMAGE -->
+
+        <div class="ai-service-main-image reveal">
+
+          ${renderImage(
+            service.mainImage,
+            service.title
+          )}
+
+        </div>
+
+
+        <!-- RIGHT CONTENT -->
+
+        <div class="ai-service-intro-content reveal">
+
+          ${renderSectionLabel(
+            "OUR EXPERTISE"
+          )}
+
+          ${renderHeading(
+            service.title,
+            "h2"
+          )}
+
+          ${renderParagraph(
+            service.subtitle,
+            "ai-service-lead"
+          )}
+
+          ${
+            hasText(service.highlight)
+              ? `
+                <div class="ai-service-highlight">
+
+                  <span class="ai-service-highlight-icon">
+                    <i
+                      class="${
+                        service.icon ||
+                        "fa-solid fa-wand-magic-sparkles"
+                      }"
+                      aria-hidden="true"
+                    ></i>
+                  </span>
+
+                  <p>
+                    ${service.highlight}
+                  </p>
+
+                </div>
+              `
+              : ""
+          }
+
+          ${renderParagraph(
+            service.description,
+            "ai-service-description"
+          )}
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ===============================================
+         AI FEATURE CARDS
+    ================================================ -->
+
+    ${
+      cards.length
+        ? `
+          <section class="ai-service-features-section">
+
+            <div class="container">
+
+              <div class="ai-service-feature-grid">
+
+                ${cards
+                  .map(
+                    (card, index) => `
+                      <article
+                        class="ai-service-feature-card reveal"
+                        style="
+                          transition-delay:
+                          ${Math.min(index * 80, 160)}ms
+                        "
+                      >
+
+                        <span
+                          class="
+                            ai-service-feature-icon
+                            ai-feature-${index + 1}
+                          "
+                        >
+                          <i
+                            class="${
+                              card.icon ||
+                              "fa-solid fa-check"
+                            }"
+                            aria-hidden="true"
+                          ></i>
+                        </span>
+
+                        <div class="ai-service-feature-content">
+
+                          ${renderHeading(
+                            card.title,
+                            "h3"
+                          )}
+
+                          ${renderParagraph(
+                            card.text
+                          )}
+
+                        </div>
+
+                      </article>
+                    `
+                  )
+                  .join("")}
+
+              </div>
+
+            </div>
+
+          </section>
+        `
+        : ""
+    }
+
+
+    <!-- ===============================================
+         WHY CHOOSE US
+    ================================================ -->
+
+    <section class="service-section ai-service-why-section">
+
+      <div class="container ai-service-why-grid">
+
+        <!-- LEFT CONTENT -->
+
+        <div class="ai-service-why-content reveal">
+
+          ${renderSectionLabel(
+            "WHY CHOOSE US"
+          )}
+
+          ${renderHeading(
+            service.sectionTwoTitle
+          )}
+
+          ${renderParagraph(
+            service.sectionTwoText
+          )}
+
+          ${
+            hasText(service.closingText)
+              ? `
+                <div class="ai-service-closing">
+                  ${renderParagraph(
+                    service.closingText
+                  )}
+                </div>
+              `
+              : ""
+          }
+
+        </div>
+
+
+        <!-- RIGHT IMAGE -->
+
+        ${
+          hasText(service.thirdImage)
+            ? `
+              <div class="ai-service-why-image reveal">
+
+                ${renderImage(
+                  service.thirdImage,
+                  service.sectionTwoTitle ||
+                  service.title
+                )}
+
+              </div>
+            `
+            : ""
+        }
+
+      </div>
+
+    </section>
+
+  `;
+}
 /* =========================================================
    REUSABLE CONTENT SECTIONS
 ========================================================= */

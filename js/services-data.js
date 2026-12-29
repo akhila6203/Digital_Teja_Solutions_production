@@ -1035,6 +1035,152 @@ window.SERVICES_DATA = {
   contactImage:
     "assets/services/service-contact.jpg",
 },
+
+"ai-video-creation": {
+  title:
+    "AI Video Creation",
+
+  pageTitle:
+    "AI Video Creation | Digital Teja Solutions",
+
+  subtitle:
+    "Transform your ideas into engaging, professional videos with AI-powered video creation solutions designed for modern businesses.",
+
+  highlight:
+    "Digital Teja Solutions helps businesses create impactful video content using modern AI technologies. From promotional videos and social media content to product showcases and brand communication, we make video production faster, flexible and effective.",
+
+  description:
+    "Our AI video creation services combine creative ideas, intelligent tools and brand-focused storytelling to produce high-quality digital content. We help businesses communicate their message clearly while reducing the time and effort involved in traditional video production.",
+
+  icon:
+    "fa-solid fa-video",
+
+  mainImage:
+    "assets/services/ai-video-creation.jpg",
+
+  cards: [
+    {
+      icon:
+        "fa-solid fa-wand-magic-sparkles",
+
+      title:
+        "AI-Powered Creativity",
+
+      text:
+        "Create engaging video content using modern AI tools and creative workflows.",
+    },
+
+    {
+      icon:
+        "fa-solid fa-bolt",
+
+      title:
+        "Faster Production",
+
+      text:
+        "Produce professional digital videos efficiently for campaigns, brands and social platforms.",
+    },
+
+    {
+      icon:
+        "fa-solid fa-film",
+
+      title:
+        "Marketing Content",
+
+      text:
+        "Develop promotional, social media and product videos aligned with your business goals.",
+    },
+  ],
+
+  sectionTwoTitle:
+    "Creative AI Videos for Modern Businesses",
+
+  sectionTwoText:
+    "We create AI-powered videos tailored to your brand, audience and marketing goals. Whether you need social media videos, promotional content or product-focused visuals, our approach helps you deliver engaging content across digital platforms.",
+
+  thirdImage:
+    "assets/services/ai-video-services.jpg",
+
+  closingText:
+    "From concept to final output, we focus on creating professional AI-powered video content that communicates your message clearly and supports your digital presence.",
+
+  contactImage:
+    "assets/services/service-contact.jpg",
+},
+
+"ai-automation": {
+  title:
+    "AI Automation",
+
+  pageTitle:
+    "AI Automation | Digital Teja Solutions",
+
+  subtitle:
+    "Simplify everyday business operations with intelligent AI automation solutions that reduce repetitive work and improve productivity.",
+
+  highlight:
+    "Digital Teja Solutions helps businesses automate repetitive processes through practical AI-powered workflows. Our automation solutions are designed to save time, improve consistency and allow your teams to focus on higher-value business activities.",
+
+  description:
+    "From customer interactions and lead management to data processing and internal workflows, we develop AI automation solutions around your business requirements. Our focus is on creating reliable and scalable processes that integrate smoothly with your existing operations.",
+
+  icon:
+    "fa-solid fa-gears",
+
+  mainImage:
+    "assets/services/ai-automation.png",
+
+  cards: [
+    {
+      icon:
+        "fa-solid fa-gears",
+
+      title:
+        "Workflow Automation",
+
+      text:
+        "Automate repetitive business processes and improve day-to-day operational efficiency.",
+    },
+
+    {
+      icon:
+        "fa-solid fa-brain",
+
+      title:
+        "Intelligent Solutions",
+
+      text:
+        "Use AI-driven workflows to support faster and more consistent business processes.",
+    },
+
+    {
+      icon:
+        "fa-solid fa-chart-line",
+
+      title:
+        "Business Efficiency",
+
+      text:
+        "Reduce manual effort and help your team focus on important business activities.",
+    },
+  ],
+
+  sectionTwoTitle:
+    "Smarter Workflows with AI Automation",
+
+  sectionTwoText:
+    "We identify repetitive and time-consuming processes in your business and transform them into streamlined automated workflows. Our solutions help improve operational efficiency while maintaining better consistency across everyday tasks.",
+
+  thirdImage:
+    "assets/services/ai-automation-solutions.jpg",
+
+  closingText:
+    "Our AI automation solutions are designed around your actual business processes, helping teams save time, simplify operations and build more efficient workflows.",
+
+  contactImage:
+    "assets/services/service-contact.jpg",
+},
   };
 
  
